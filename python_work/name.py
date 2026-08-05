@@ -13,3 +13,13 @@ message ="Hello, " + full_name.title() + "!"
 print(message)
 
 # Strings with Tabs
+languages="python\nJava\nC++"
+programming="\tPython"
+print(languages)
+print(programming)
+
+# Stripping Whitespace
+favorite_language='python ' # Trailing whitespace
+print(favorite_language.rstrip())
+favorite_language=' python' # Leading whitespace
+print(favorite_language.strip())
